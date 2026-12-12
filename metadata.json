@@ -1,0 +1,6 @@
+{
+  "name": "InteriorVision",
+  "description": "AI-платформа для создания и визуализации дизайна интерьера по фотографии вашей комнаты.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
